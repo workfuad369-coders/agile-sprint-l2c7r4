@@ -13,22 +13,42 @@
 /* Light theme values */
 :root,
 [data-theme="light"] {
-  --background: #fbfaf9;
-  --foreground: #212c25;
-  --accent: #b88723;
-  --accent-foreground: #fcfdfc;
-  --muted: #eae9e6;
-  --muted-foreground: #63746a;
-  --border: #ddd7ca;
+  --background: #e2e3de;
+  --foreground: #392f43;
+  --accent: #392f43;
+  --accent-foreground: #e2e3de;
+  --muted: #d1d4d2;
+  --muted-foreground: #5d5566;
+  --border: #392f43;
 }
 
 /* Dark theme values */
 [data-theme="dark"] {
-  --background: #172527;
-  --foreground: #dedce5;
-  --accent: #34d4ea;
-  --accent-foreground: #f7f7f8;
-  --muted: #385356;
-  --muted-foreground: #bebac9;
-  --border: #4ba8b4;
+  --background: #231d29;
+  --foreground: #e2e3de;
+  --accent: #b9bebd;
+  --accent-foreground: #231d29;
+  --muted: #392f43;
+  --muted-foreground: #a6adb0;
+  --border: #8f9c9f;
+}
+
+/* Optional: Google Fonts import */
+@import url('https://fonts.googleapis.com/css2?family=Barrio&display=swap');
+
+h1, h2, h3,
+.theme-accent {
+  font-family: "Barrio", system-ui, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+/* Paper-cutout sticker border for cards/images */
+.paper-card {
+  background: var(--background);
+  border: 2px solid var(--border);
+  box-shadow: 0 0 0 4px #e2e3de, 4px 4px 0 4px var(--border);
+}
+
+[data-theme="dark"] .paper-card {
+  box-shadow: 0 0 0 4px #231d29, 4px 4px 0 4px var(--border);
 }
